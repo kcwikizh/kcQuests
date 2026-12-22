@@ -5,9 +5,16 @@ import re
 import requests
 import wikitextparser as wtp
 
+from src.kcwiki.equip_data import normalize_equip_name, parse_wiki_equip_module
 from src.kcwiki.helper import filter_text
 from src.kcwiki.quest import Quest
-from src.kcwiki.constants import BEFORE_PARSE_FILTERS, URL_LIST, SLOT_ITEM_URL, HEADERS
+from src.kcwiki.constants import (
+    BEFORE_PARSE_FILTERS,
+    URL_LIST,
+    SLOT_ITEM_URL,
+    WIKI_EQUIP_DATA_URL,
+    HEADERS,
+)
 
 
 class Quests:
@@ -18,6 +25,9 @@ class Quests:
 
     def __init__(self):
         self.quest_map = None
+        self.equip_names = {}
+        self.reward_equip_names = {}
+        self.wiki_equip = {}
         self.session = requests.Session()
         self.session.headers = HEADERS
 
@@ -28,6 +38,19 @@ class Quests:
         items = json.loads(result.text)
         for item in items:
             self.slot_items[item["id"]] = item["chinese_name"] if item["chinese_name"] is not None else item["name"]
+        self.query_wiki_equip_names()
+        self._build_equip_maps()
+
+    def query_wiki_equip_names(self):
+        result = self.session.get(WIKI_EQUIP_DATA_URL)
+        entries = parse_wiki_equip_module(result.text)
+        if not entries:
+            print('Warning: failed to parse kcwiki equip module, keep existing equip-wiki.json')
+            return
+        with open(os.path.join(self.output, 'equip-wiki.json'), 'w', encoding='utf-8') as f:
+            json.dump(entries, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+        self.wiki_equip = {entry['id']: entry for entry in entries}
 
     def load_solt_items(self):
         with open(os.path.join(self.output, 'equip.json')) as f:
@@ -35,6 +58,42 @@ class Quests:
             items = json.loads(result)
             for item in items:
                 self.slot_items[item["id"]] = item["chinese_name"] if item["chinese_name"] is not None else item["name"]
+        wiki_path = os.path.join(self.output, 'equip-wiki.json')
+        if os.path.exists(wiki_path):
+            with open(wiki_path, encoding='utf-8') as f:
+                wiki_entries = json.load(f)
+            if isinstance(wiki_entries, dict):
+                wiki_entries = wiki_entries.values()
+            self.wiki_equip = {entry['id']: entry for entry in wiki_entries}
+        self._build_equip_maps()
+
+    def _build_equip_maps(self):
+        equip_names = {}
+        reward_names = {}
+
+        def add_name(name, equip_id, overwrite):
+            if not name:
+                return
+            for key in (name, normalize_equip_name(name)):
+                if overwrite:
+                    equip_names[key] = equip_id
+                else:
+                    equip_names.setdefault(key, equip_id)
+
+        for equip_id, entry in self.wiki_equip.items():
+            cn_name = entry.get('chinese_name')
+            jp_name = entry.get('name')
+            add_name(cn_name, equip_id, True)
+            add_name(jp_name, equip_id, True)
+            name = cn_name or jp_name
+            if name:
+                reward_names[equip_id] = name
+        for equip_id, name in self.slot_items.items():
+            if name and equip_id not in reward_names:
+                reward_names[equip_id] = name
+            add_name(name, equip_id, False)
+        self.equip_names = equip_names
+        self.reward_equip_names = reward_names
 
     def set_output(self, path):
         self.output = path
@@ -94,7 +153,11 @@ class Quests:
                         if template.comments[0].contents.strip() == '':
                             continue
 
-                        quest = Quest.from_wt_template(template=template, items=self.slot_items)
+                        quest = Quest.from_wt_template(
+                            template=template,
+                            items=self.slot_items,
+                            equip_names=self.equip_names,
+                            reward_equip_names=self.reward_equip_names)
                         _quests.append(quest)
             self.quest_map[key] = _quests
             self.quests.extend(_quests)

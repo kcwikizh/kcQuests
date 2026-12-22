@@ -24,3 +24,4 @@ HEADERS = {
 }
 
 SLOT_ITEM_URL = 'https://kcwikizh.github.io/kcdata/slotitem/all.json'
+WIKI_EQUIP_DATA_URL = 'https://zh.kcwiki.cn/index.php?title=%E6%A8%A1%E5%9D%97:%E8%88%B0%E5%A8%98%E8%A3%85%E5%A4%87%E6%95%B0%E6%8D%AE%E6%94%B9&action=raw'

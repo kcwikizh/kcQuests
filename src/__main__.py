@@ -13,7 +13,7 @@ def run(output):
 
     parser_command1 = subparsers.add_parser('kcQuests', help='kcQuests项目原格式')
     parser_command1.add_argument(
-        '-d', '--download', help='Need download new items data')
+        '-d', '--download', type=int, default=0, help='Need download new items data')
     # parser_command1.add_argument('output', type=str, help='Output path')
 
     parser_command2 = subparsers.add_parser(

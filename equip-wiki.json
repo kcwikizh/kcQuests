@@ -1,0 +1,2927 @@
+[
+ {
+  "id": 1,
+  "name": "12cm単装砲",
+  "chinese_name": "12cm单装炮"
+ },
+ {
+  "id": 2,
+  "name": "12.7cm連装砲",
+  "chinese_name": "12.7cm连装炮"
+ },
+ {
+  "id": 3,
+  "name": "10cm連装高角砲",
+  "chinese_name": "10cm连装高角炮"
+ },
+ {
+  "id": 4,
+  "name": "14cm単装砲",
+  "chinese_name": "14cm单装炮"
+ },
+ {
+  "id": 5,
+  "name": "15.5cm三連装砲",
+  "chinese_name": "15.5cm三连装炮"
+ },
+ {
+  "id": 6,
+  "name": "20.3cm連装砲",
+  "chinese_name": "20.3cm连装炮"
+ },
+ {
+  "id": 7,
+  "name": "35.6cm連装砲",
+  "chinese_name": "35.6cm连装炮"
+ },
+ {
+  "id": 8,
+  "name": "41cm連装砲",
+  "chinese_name": "41cm连装炮"
+ },
+ {
+  "id": 9,
+  "name": "46cm三連装砲",
+  "chinese_name": "46cm三连装炮"
+ },
+ {
+  "id": 10,
+  "name": "12.7cm連装高角砲",
+  "chinese_name": "12.7cm连装高角炮"
+ },
+ {
+  "id": 11,
+  "name": "15.2cm単装砲",
+  "chinese_name": "15.2cm单装炮"
+ },
+ {
+  "id": 12,
+  "name": "15.5cm三連装副砲",
+  "chinese_name": "15.5cm三连装副炮"
+ },
+ {
+  "id": 13,
+  "name": "61cm三連装魚雷",
+  "chinese_name": "61cm三连装鱼雷"
+ },
+ {
+  "id": 14,
+  "name": "61cm四連装魚雷",
+  "chinese_name": "61cm四连装鱼雷"
+ },
+ {
+  "id": 15,
+  "name": "61cm四連装(酸素)魚雷",
+  "chinese_name": "61cm四连装(酸素)鱼雷"
+ },
+ {
+  "id": 16,
+  "name": "九七式艦攻",
+  "chinese_name": "九七式舰攻"
+ },
+ {
+  "id": 17,
+  "name": "天山",
+  "chinese_name": "天山"
+ },
+ {
+  "id": 18,
+  "name": "流星",
+  "chinese_name": "流星"
+ },
+ {
+  "id": 19,
+  "name": "九六式艦戦",
+  "chinese_name": "九六式舰战"
+ },
+ {
+  "id": 20,
+  "name": "零式艦戦21型",
+  "chinese_name": "零式舰战21型"
+ },
+ {
+  "id": 21,
+  "name": "零式艦戦52型",
+  "chinese_name": "零式舰战52型"
+ },
+ {
+  "id": 22,
+  "name": "試製烈風 後期型",
+  "chinese_name": "试制烈风 后期型"
+ },
+ {
+  "id": 23,
+  "name": "九九式艦爆",
+  "chinese_name": "九九式舰爆"
+ },
+ {
+  "id": 24,
+  "name": "彗星",
+  "chinese_name": "彗星"
+ },
+ {
+  "id": 25,
+  "name": "零式水上偵察機",
+  "chinese_name": "零式水上侦察机"
+ },
+ {
+  "id": 26,
+  "name": "瑞雲",
+  "chinese_name": "瑞云"
+ },
+ {
+  "id": 27,
+  "name": "13号対空電探",
+  "chinese_name": "13号对空电探"
+ },
+ {
+  "id": 28,
+  "name": "22号対水上電探",
+  "chinese_name": "22号对水上电探"
+ },
+ {
+  "id": 29,
+  "name": "33号対水上電探",
+  "chinese_name": "33号对水上电探"
+ },
+ {
+  "id": 30,
+  "name": "21号対空電探",
+  "chinese_name": "21号对空电探"
+ },
+ {
+  "id": 31,
+  "name": "32号対水上電探",
+  "chinese_name": "32号对水上电探"
+ },
+ {
+  "id": 32,
+  "name": "42号対空電探",
+  "chinese_name": "42号对空电探"
+ },
+ {
+  "id": 33,
+  "name": "改良型艦本式タービン",
+  "chinese_name": "改良型舰本式叶轮机"
+ },
+ {
+  "id": 34,
+  "name": "強化型艦本式缶",
+  "chinese_name": "强化型舰本式缶"
+ },
+ {
+  "id": 35,
+  "name": "三式弾",
+  "chinese_name": "三式弹"
+ },
+ {
+  "id": 36,
+  "name": "九一式徹甲弾",
+  "chinese_name": "九一式彻甲弹"
+ },
+ {
+  "id": 37,
+  "name": "7.7mm機銃",
+  "chinese_name": "7.7mm机铳"
+ },
+ {
+  "id": 38,
+  "name": "12.7mm単装機銃",
+  "chinese_name": "12.7mm单装机铳"
+ },
+ {
+  "id": 39,
+  "name": "25mm連装機銃",
+  "chinese_name": "25mm连装机枪"
+ },
+ {
+  "id": 40,
+  "name": "25mm三連装機銃",
+  "chinese_name": "25mm三连装机铳"
+ },
+ {
+  "id": 41,
+  "name": "甲標的 甲型",
+  "chinese_name": "甲标的 甲型"
+ },
+ {
+  "id": 42,
+  "name": "応急修理要員",
+  "chinese_name": "应急修理要员"
+ },
+ {
+  "id": 43,
+  "name": "応急修理女神",
+  "chinese_name": "应急修理女神"
+ },
+ {
+  "id": 44,
+  "name": "九四式爆雷投射機",
+  "chinese_name": "九四式爆雷投射机"
+ },
+ {
+  "id": 45,
+  "name": "三式爆雷投射機",
+  "chinese_name": "三式爆雷投射机"
+ },
+ {
+  "id": 46,
+  "name": "九三式水中聴音機",
+  "chinese_name": "九三式水中听音机"
+ },
+ {
+  "id": 47,
+  "name": "三式水中探信儀",
+  "chinese_name": "三式水中探信仪"
+ },
+ {
+  "id": 48,
+  "name": "12cm単装高角砲",
+  "chinese_name": "12cm单装高角炮"
+ },
+ {
+  "id": 49,
+  "name": "25mm単装機銃",
+  "chinese_name": "25mm单装机枪"
+ },
+ {
+  "id": 50,
+  "name": "20.3cm(3号)連装砲",
+  "chinese_name": "20.3cm(3号)连装炮"
+ },
+ {
+  "id": 51,
+  "name": "12cm30連装噴進砲",
+  "chinese_name": "12cm30连装喷进炮"
+ },
+ {
+  "id": 52,
+  "name": "流星改",
+  "chinese_name": "流星改"
+ },
+ {
+  "id": 53,
+  "name": "烈風 一一型",
+  "chinese_name": "烈风 一一型"
+ },
+ {
+  "id": 54,
+  "name": "彩雲",
+  "chinese_name": "彩云"
+ },
+ {
+  "id": 55,
+  "name": "紫電改二",
+  "chinese_name": "紫电改二"
+ },
+ {
+  "id": 56,
+  "name": "震電改",
+  "chinese_name": "震电改"
+ },
+ {
+  "id": 57,
+  "name": "彗星一二型甲",
+  "chinese_name": "彗星一二型甲"
+ },
+ {
+  "id": 58,
+  "name": "61cm五連装(酸素)魚雷",
+  "chinese_name": "61cm五连装(酸素)鱼雷"
+ },
+ {
+  "id": 59,
+  "name": "零式水上観測機",
+  "chinese_name": "零式水上观测机"
+ },
+ {
+  "id": 60,
+  "name": "零式艦戦62型(爆戦)",
+  "chinese_name": "零式舰战62型(爆战)"
+ },
+ {
+  "id": 61,
+  "name": "二式艦上偵察機",
+  "chinese_name": "二式舰上侦察机"
+ },
+ {
+  "id": 62,
+  "name": "試製晴嵐",
+  "chinese_name": "试制晴岚"
+ },
+ {
+  "id": 63,
+  "name": "12.7cm連装砲B型改二",
+  "chinese_name": "12.7cm连装炮B型改二"
+ },
+ {
+  "id": 64,
+  "name": "Ju87C改",
+  "chinese_name": "Ju87C改"
+ },
+ {
+  "id": 65,
+  "name": "15.2cm連装砲",
+  "chinese_name": "15.2cm连装炮"
+ },
+ {
+  "id": 66,
+  "name": "8cm高角砲",
+  "chinese_name": "8cm高角炮"
+ },
+ {
+  "id": 67,
+  "name": "53cm艦首(酸素)魚雷",
+  "chinese_name": "53cm舰首(酸素)鱼雷"
+ },
+ {
+  "id": 68,
+  "name": "大発動艇",
+  "chinese_name": "大发动艇"
+ },
+ {
+  "id": 69,
+  "name": "カ号観測機",
+  "chinese_name": "Ka号观测机"
+ },
+ {
+  "id": 70,
+  "name": "三式指揮連絡機(対潜)",
+  "chinese_name": "三式指挥联络机(对潜)"
+ },
+ {
+  "id": 71,
+  "name": "10cm連装高角砲(砲架)",
+  "chinese_name": "10cm连装高角炮(炮架)"
+ },
+ {
+  "id": 72,
+  "name": "増設バルジ(中型艦)",
+  "chinese_name": "增设防雷鼓包(中型舰)"
+ },
+ {
+  "id": 73,
+  "name": "増設バルジ(大型艦)",
+  "chinese_name": "增设防雷鼓包(大型舰)"
+ },
+ {
+  "id": 74,
+  "name": "探照灯",
+  "chinese_name": "探照灯"
+ },
+ {
+  "id": 75,
+  "name": "ドラム缶(輸送用)",
+  "chinese_name": "鼓桶(运输用)"
+ },
+ {
+  "id": 76,
+  "name": "38cm連装砲",
+  "chinese_name": "38cm连装炮"
+ },
+ {
+  "id": 77,
+  "name": "15cm連装副砲",
+  "chinese_name": "15cm连装副炮"
+ },
+ {
+  "id": 78,
+  "name": "12.7cm単装砲",
+  "chinese_name": "12.7cm单装炮"
+ },
+ {
+  "id": 79,
+  "name": "瑞雲(六三四空)",
+  "chinese_name": "瑞云(六三四空)"
+ },
+ {
+  "id": 80,
+  "name": "瑞雲12型",
+  "chinese_name": "瑞云12型"
+ },
+ {
+  "id": 81,
+  "name": "瑞雲12型(六三四空)",
+  "chinese_name": "瑞云12型(六三四空)"
+ },
+ {
+  "id": 82,
+  "name": "九七式艦攻(九三一空)",
+  "chinese_name": "九七式舰攻(九三一空)"
+ },
+ {
+  "id": 83,
+  "name": "天山(九三一空)",
+  "chinese_name": "天山(九三一空)"
+ },
+ {
+  "id": 84,
+  "name": "2cm 四連装FlaK 38",
+  "chinese_name": "2cm 四连装FlaK 38"
+ },
+ {
+  "id": 85,
+  "name": "3.7cm FlaK M42",
+  "chinese_name": "3.7cm FlaK M42"
+ },
+ {
+  "id": 86,
+  "name": "艦艇修理施設",
+  "chinese_name": "舰艇修理设施"
+ },
+ {
+  "id": 87,
+  "name": "新型高温高圧缶",
+  "chinese_name": "新型高温高压缶"
+ },
+ {
+  "id": 88,
+  "name": "22号対水上電探改四",
+  "chinese_name": "22号对水上电探改四"
+ },
+ {
+  "id": 89,
+  "name": "21号対空電探改",
+  "chinese_name": "21号对空电探改"
+ },
+ {
+  "id": 90,
+  "name": "20.3cm(2号)連装砲",
+  "chinese_name": "20.3cm(2号)连装炮"
+ },
+ {
+  "id": 91,
+  "name": "12.7cm連装高角砲(後期型)",
+  "chinese_name": "12.7cm连装高角炮(后期型)"
+ },
+ {
+  "id": 92,
+  "name": "毘式40mm連装機銃",
+  "chinese_name": "毘式40mm连装机铳"
+ },
+ {
+  "id": 93,
+  "name": "九七式艦攻(友永隊)",
+  "chinese_name": "九七式舰攻(友永队)"
+ },
+ {
+  "id": 94,
+  "name": "天山一二型(友永隊)",
+  "chinese_name": "天山一二型(友永队)"
+ },
+ {
+  "id": 95,
+  "name": "潜水艦53cm艦首魚雷(8門)",
+  "chinese_name": "潜水舰53cm舰首鱼雷(8门)"
+ },
+ {
+  "id": 96,
+  "name": "零式艦戦21型(熟練)",
+  "chinese_name": "零式舰战21型(熟练)"
+ },
+ {
+  "id": 97,
+  "name": "九九式艦爆(熟練)",
+  "chinese_name": "九九式舰爆(熟练)"
+ },
+ {
+  "id": 98,
+  "name": "九七式艦攻(熟練)",
+  "chinese_name": "九七式舰攻(熟练)"
+ },
+ {
+  "id": 99,
+  "name": "九九式艦爆(江草隊)",
+  "chinese_name": "九九式舰爆(江草队)"
+ },
+ {
+  "id": 100,
+  "name": "彗星(江草隊)",
+  "chinese_name": "彗星(江草队)"
+ },
+ {
+  "id": 101,
+  "name": "照明弾",
+  "chinese_name": "照明弹"
+ },
+ {
+  "id": 102,
+  "name": "九八式水上偵察機(夜偵)",
+  "chinese_name": "九八式水上侦察机(夜侦)"
+ },
+ {
+  "id": 103,
+  "name": "試製35.6cm三連装砲",
+  "chinese_name": "试制35.6cm三连装炮"
+ },
+ {
+  "id": 104,
+  "name": "35.6cm連装砲(ダズル迷彩)",
+  "chinese_name": "35.6cm连装炮(迷彩)"
+ },
+ {
+  "id": 105,
+  "name": "試製41cm三連装砲",
+  "chinese_name": "试制41cm三连装炮"
+ },
+ {
+  "id": 106,
+  "name": "13号対空電探改",
+  "chinese_name": "13号对空电探改"
+ },
+ {
+  "id": 107,
+  "name": "艦隊司令部施設",
+  "chinese_name": "舰队司令部设施"
+ },
+ {
+  "id": 108,
+  "name": "熟練艦載機整備員",
+  "chinese_name": "熟练舰载机整备员"
+ },
+ {
+  "id": 109,
+  "name": "零戦52型丙(六〇一空)",
+  "chinese_name": "零战52型丙(六〇一空)"
+ },
+ {
+  "id": 110,
+  "name": "烈風(六〇一空)",
+  "chinese_name": "烈风(六〇一空)"
+ },
+ {
+  "id": 111,
+  "name": "彗星(六〇一空)",
+  "chinese_name": "彗星(六〇一空)"
+ },
+ {
+  "id": 112,
+  "name": "天山(六〇一空)",
+  "chinese_name": "天山(六〇一空)"
+ },
+ {
+  "id": 113,
+  "name": "流星(六〇一空)",
+  "chinese_name": "流星(六〇一空)"
+ },
+ {
+  "id": 114,
+  "name": "38cm連装砲改",
+  "chinese_name": "38cm连装炮改"
+ },
+ {
+  "id": 115,
+  "name": "Ar196改",
+  "chinese_name": "Ar196改"
+ },
+ {
+  "id": 116,
+  "name": "一式徹甲弾",
+  "chinese_name": "一式彻甲弹"
+ },
+ {
+  "id": 117,
+  "name": "試製46cm連装砲",
+  "chinese_name": "试制46cm连装炮"
+ },
+ {
+  "id": 118,
+  "name": "紫雲",
+  "chinese_name": "紫云"
+ },
+ {
+  "id": 119,
+  "name": "14cm連装砲",
+  "chinese_name": "14cm连装炮"
+ },
+ {
+  "id": 120,
+  "name": "91式高射装置",
+  "chinese_name": "91式高射装置"
+ },
+ {
+  "id": 121,
+  "name": "94式高射装置",
+  "chinese_name": "94式高射装置"
+ },
+ {
+  "id": 122,
+  "name": "10cm連装高角砲+高射装置",
+  "chinese_name": "10cm连装高角炮+高射装置"
+ },
+ {
+  "id": 123,
+  "name": "SKC34 20.3cm連装砲",
+  "chinese_name": "SKC34 20.3cm连装炮"
+ },
+ {
+  "id": 124,
+  "name": "FuMO25 レーダー",
+  "chinese_name": "FuMO25 雷达"
+ },
+ {
+  "id": 125,
+  "name": "61cm三連装(酸素)魚雷",
+  "chinese_name": "61cm三连装(酸素)鱼雷"
+ },
+ {
+  "id": 126,
+  "name": "WG42 (Wurfgerät 42)",
+  "chinese_name": "WG42(Wurfgerät 42)"
+ },
+ {
+  "id": 127,
+  "name": "試製FaT仕様九五式酸素魚雷改",
+  "chinese_name": "试制FaT仕样九五式酸素鱼雷改"
+ },
+ {
+  "id": 128,
+  "name": "試製51cm連装砲",
+  "chinese_name": "试制51cm连装炮"
+ },
+ {
+  "id": 129,
+  "name": "熟練見張員",
+  "chinese_name": "熟练见张员"
+ },
+ {
+  "id": 130,
+  "name": "12.7cm高角砲+高射装置",
+  "chinese_name": "12.7cm连装高角炮+高射装置"
+ },
+ {
+  "id": 131,
+  "name": "25mm三連装機銃 集中配備",
+  "chinese_name": "25mm三连装机铳 集中配备"
+ },
+ {
+  "id": 132,
+  "name": "零式水中聴音機",
+  "chinese_name": "零式水中听音机"
+ },
+ {
+  "id": 133,
+  "name": "381mm/50 三連装砲",
+  "chinese_name": "381mm/50 三连装炮"
+ },
+ {
+  "id": 134,
+  "name": "OTO 152mm三連装速射砲",
+  "chinese_name": "OTO 152mm三连装速射炮"
+ },
+ {
+  "id": 135,
+  "name": "90mm単装高角砲",
+  "chinese_name": "90mm单装高角炮"
+ },
+ {
+  "id": 136,
+  "name": "プリエーゼ式水中防御隔壁",
+  "chinese_name": "普列塞式水中防御隔壁"
+ },
+ {
+  "id": 137,
+  "name": "381mm/50 三連装砲改",
+  "chinese_name": "381mm/50 三连装炮改"
+ },
+ {
+  "id": 138,
+  "name": "二式大艇",
+  "chinese_name": "二式大艇"
+ },
+ {
+  "id": 139,
+  "name": "15.2cm連装砲改",
+  "chinese_name": "15.2cm连装炮改"
+ },
+ {
+  "id": 140,
+  "name": "96式150cm探照灯",
+  "chinese_name": "96式150cm探照灯"
+ },
+ {
+  "id": 141,
+  "name": "32号対水上電探改",
+  "chinese_name": "32号对水上电探改"
+ },
+ {
+  "id": 142,
+  "name": "15m二重測距儀+21号電探改二",
+  "chinese_name": "15m二重测距仪+21号电探改二"
+ },
+ {
+  "id": 143,
+  "name": "九七式艦攻(村田隊)",
+  "chinese_name": "九七式舰攻(村田队)"
+ },
+ {
+  "id": 144,
+  "name": "天山一二型(村田隊)",
+  "chinese_name": "天山一二型(村田队)"
+ },
+ {
+  "id": 145,
+  "name": "戦闘糧食",
+  "chinese_name": "战斗粮食"
+ },
+ {
+  "id": 146,
+  "name": "洋上補給",
+  "chinese_name": "洋上补给"
+ },
+ {
+  "id": 147,
+  "name": "120mm/50 連装砲",
+  "chinese_name": "120mm/50 连装炮"
+ },
+ {
+  "id": 148,
+  "name": "試製南山",
+  "chinese_name": "试制南山"
+ },
+ {
+  "id": 149,
+  "name": "四式水中聴音機",
+  "chinese_name": "四式水中听音机"
+ },
+ {
+  "id": 150,
+  "name": "秋刀魚の缶詰",
+  "chinese_name": "秋刀鱼罐头"
+ },
+ {
+  "id": 151,
+  "name": "試製景雲(艦偵型)",
+  "chinese_name": "试制景云(舰侦型)"
+ },
+ {
+  "id": 152,
+  "name": "零式艦戦52型(熟練)",
+  "chinese_name": "零式舰战52型(熟练)"
+ },
+ {
+  "id": 153,
+  "name": "零戦52型丙(付岩井小隊)",
+  "chinese_name": "零战52型丙(付岩井小队)"
+ },
+ {
+  "id": 154,
+  "name": "零戦62型(爆戦/岩井隊)",
+  "chinese_name": "零战62型(爆战/岩井队)"
+ },
+ {
+  "id": 155,
+  "name": "零戦21型(付岩本小隊)",
+  "chinese_name": "零战21型(付岩本小队)"
+ },
+ {
+  "id": 156,
+  "name": "零戦52型甲(付岩本小隊)",
+  "chinese_name": "零战52型甲(付岩本小队)"
+ },
+ {
+  "id": 157,
+  "name": "零式艦戦53型(岩本隊)",
+  "chinese_name": "零式舰战53型(岩本队)"
+ },
+ {
+  "id": 158,
+  "name": "Bf109T改",
+  "chinese_name": "Bf109T改"
+ },
+ {
+  "id": 159,
+  "name": "Fw190T改",
+  "chinese_name": "Fw190T改"
+ },
+ {
+  "id": 160,
+  "name": "10.5cm連装砲",
+  "chinese_name": "10.5cm连装炮"
+ },
+ {
+  "id": 161,
+  "name": "16inch三連装砲 Mk.7",
+  "chinese_name": "16inch三连装炮 Mk.7"
+ },
+ {
+  "id": 162,
+  "name": "203mm/53 連装砲",
+  "chinese_name": "203mm/53 连装炮"
+ },
+ {
+  "id": 163,
+  "name": "Ro.43水偵",
+  "chinese_name": "Ro.43水侦"
+ },
+ {
+  "id": 164,
+  "name": "Ro.44水上戦闘機",
+  "chinese_name": "Ro.44水上战斗机"
+ },
+ {
+  "id": 165,
+  "name": "二式水戦改",
+  "chinese_name": "二式水战改"
+ },
+ {
+  "id": 166,
+  "name": "大発動艇(八九式中戦車&陸戦隊)",
+  "chinese_name": "大发动艇(八九式中战车&陆战队)"
+ },
+ {
+  "id": 167,
+  "name": "特二式内火艇",
+  "chinese_name": "特二式内火艇"
+ },
+ {
+  "id": 168,
+  "name": "九六式陸攻",
+  "chinese_name": "九六式陆攻"
+ },
+ {
+  "id": 169,
+  "name": "一式陸攻",
+  "chinese_name": "一式陆攻"
+ },
+ {
+  "id": 170,
+  "name": "一式陸攻(野中隊)",
+  "chinese_name": "一式陆攻(野中队)"
+ },
+ {
+  "id": 171,
+  "name": "OS2U",
+  "chinese_name": "OS2U"
+ },
+ {
+  "id": 172,
+  "name": "5inch連装砲 Mk.28 mod.2",
+  "chinese_name": "5inch连装炮 Mk.28 mod.2"
+ },
+ {
+  "id": 173,
+  "name": "Bofors 40mm四連装機関砲",
+  "chinese_name": "Bofors 40mm四连装机关炮"
+ },
+ {
+  "id": 174,
+  "name": "53cm連装魚雷",
+  "chinese_name": "53cm连装鱼雷"
+ },
+ {
+  "id": 175,
+  "name": "雷電",
+  "chinese_name": "雷电"
+ },
+ {
+  "id": 176,
+  "name": "三式戦 飛燕",
+  "chinese_name": "三式战 飞燕"
+ },
+ {
+  "id": 177,
+  "name": "三式戦 飛燕(飛行第244戦隊)",
+  "chinese_name": "三式战 飞燕(飞行第244战队)"
+ },
+ {
+  "id": 178,
+  "name": "PBY-5A Catalina",
+  "chinese_name": "PBY-5A Catalina"
+ },
+ {
+  "id": 179,
+  "name": "試製61cm六連装(酸素)魚雷",
+  "chinese_name": "试制61cm六连装(酸素)鱼雷"
+ },
+ {
+  "id": 180,
+  "name": "一式陸攻 二二型甲",
+  "chinese_name": "一式陆攻二二型甲"
+ },
+ {
+  "id": 181,
+  "name": "零式艦戦32型",
+  "chinese_name": "零式舰战32型"
+ },
+ {
+  "id": 182,
+  "name": "零式艦戦32型(熟練)",
+  "chinese_name": "零式舰战32型(熟练)"
+ },
+ {
+  "id": 183,
+  "name": "16inch三連装砲 Mk.7+GFCS",
+  "chinese_name": "16inch三连装炮 Mk.7+GFCS"
+ },
+ {
+  "id": 184,
+  "name": "Re.2001 OR改",
+  "chinese_name": "Re.2001 OR改"
+ },
+ {
+  "id": 185,
+  "name": "三式戦 飛燕一型丁",
+  "chinese_name": "三式战 飞燕一型丁"
+ },
+ {
+  "id": 186,
+  "name": "一式陸攻 三四型",
+  "chinese_name": "一式陆攻三四型"
+ },
+ {
+  "id": 187,
+  "name": "銀河",
+  "chinese_name": "银河"
+ },
+ {
+  "id": 188,
+  "name": "Re.2001 G改",
+  "chinese_name": "Re.2001 G改"
+ },
+ {
+  "id": 189,
+  "name": "Re.2005 改",
+  "chinese_name": "Re.2005改"
+ },
+ {
+  "id": 190,
+  "name": "38.1cm Mk.I連装砲",
+  "chinese_name": "38.1cm Mk.I连装炮"
+ },
+ {
+  "id": 191,
+  "name": "QF 2ポンド8連装ポンポン砲",
+  "chinese_name": "QF 2磅8连装砰砰炮"
+ },
+ {
+  "id": 192,
+  "name": "38.1cm Mk.I/N連装砲改",
+  "chinese_name": "38.1cm Mk.I/N连装炮改"
+ },
+ {
+  "id": 193,
+  "name": "特大発動艇",
+  "chinese_name": "特大发动艇"
+ },
+ {
+  "id": 194,
+  "name": "Late 298B",
+  "chinese_name": "Laté 298B"
+ },
+ {
+  "id": 195,
+  "name": "SBD",
+  "chinese_name": "SBD"
+ },
+ {
+  "id": 196,
+  "name": "TBD",
+  "chinese_name": "TBD"
+ },
+ {
+  "id": 197,
+  "name": "F4F-3",
+  "chinese_name": "F4F-3"
+ },
+ {
+  "id": 198,
+  "name": "F4F-4",
+  "chinese_name": "F4F-4"
+ },
+ {
+  "id": 199,
+  "name": "噴式景雲改",
+  "chinese_name": "喷气式景云改"
+ },
+ {
+  "id": 200,
+  "name": "橘花改",
+  "chinese_name": "橘花改"
+ },
+ {
+  "id": 201,
+  "name": "紫電一一型",
+  "chinese_name": "紫电一一型"
+ },
+ {
+  "id": 202,
+  "name": "紫電二一型 紫電改",
+  "chinese_name": "紫电二一型 紫电改"
+ },
+ {
+  "id": 203,
+  "name": "艦本新設計 増設バルジ(中型艦)",
+  "chinese_name": "舰本新设计 增设防雷鼓包(中型舰)"
+ },
+ {
+  "id": 204,
+  "name": "艦本新設計 増設バルジ(大型艦)",
+  "chinese_name": "舰本新设计 增设防雷鼓包(大型舰)"
+ },
+ {
+  "id": 205,
+  "name": "F6F-3",
+  "chinese_name": "F6F-3"
+ },
+ {
+  "id": 206,
+  "name": "F6F-5",
+  "chinese_name": "F6F-5"
+ },
+ {
+  "id": 207,
+  "name": "瑞雲(六三一空)",
+  "chinese_name": "瑞云(六三一空)"
+ },
+ {
+  "id": 208,
+  "name": "晴嵐(六三一空)",
+  "chinese_name": "晴岚(六三一空)"
+ },
+ {
+  "id": 209,
+  "name": "彩雲(輸送用分解済)",
+  "chinese_name": "彩云(输送用分解版)"
+ },
+ {
+  "id": 210,
+  "name": "潜水艦搭載電探&水防式望遠鏡",
+  "chinese_name": "潜水艇搭载电探&防水式望远镜"
+ },
+ {
+  "id": 211,
+  "name": "潜水艦搭載電探&逆探(E27)",
+  "chinese_name": "潜水艇搭载电探&逆探(E27)"
+ },
+ {
+  "id": 212,
+  "name": "彩雲(東カロリン空)",
+  "chinese_name": "彩云(东加罗林空)"
+ },
+ {
+  "id": 213,
+  "name": "後期型艦首魚雷(6門)",
+  "chinese_name": "后期型舰首鱼雷(6门)"
+ },
+ {
+  "id": 214,
+  "name": "熟練聴音員+後期型艦首魚雷(6門)",
+  "chinese_name": "熟练听音员+后期型舰首鱼雷(6门)"
+ },
+ {
+  "id": 215,
+  "name": "Ro.44水上戦闘機bis",
+  "chinese_name": "Ro.44水上战斗机bis"
+ },
+ {
+  "id": 216,
+  "name": "二式水戦改(熟練)",
+  "chinese_name": "二式水战改(熟练)"
+ },
+ {
+  "id": 217,
+  "name": "強風改",
+  "chinese_name": "强风改"
+ },
+ {
+  "id": 218,
+  "name": "四式戦 疾風",
+  "chinese_name": "四式战 疾风"
+ },
+ {
+  "id": 219,
+  "name": "零式艦戦63型(爆戦)",
+  "chinese_name": "零式舰战63型(爆战)"
+ },
+ {
+  "id": 220,
+  "name": "8cm高角砲改+増設機銃",
+  "chinese_name": "8cm高角炮改+增设机铳"
+ },
+ {
+  "id": 221,
+  "name": "一式戦 隼II型",
+  "chinese_name": "一式战 隼II型"
+ },
+ {
+  "id": 222,
+  "name": "一式戦 隼III型甲",
+  "chinese_name": "一式战 隼III型甲"
+ },
+ {
+  "id": 223,
+  "name": "一式戦 隼III型甲(54戦隊)",
+  "chinese_name": "一式战 隼III型甲(54战队)"
+ },
+ {
+  "id": 224,
+  "name": "爆装一式戦 隼III型改(65戦隊)",
+  "chinese_name": "爆装一式战 隼III型改(65战队)"
+ },
+ {
+  "id": 225,
+  "name": "一式戦 隼II型(64戦隊)",
+  "chinese_name": "一式战 隼II型(64战队)"
+ },
+ {
+  "id": 226,
+  "name": "九五式爆雷",
+  "chinese_name": "九五式爆雷"
+ },
+ {
+  "id": 227,
+  "name": "二式爆雷",
+  "chinese_name": "二式爆雷"
+ },
+ {
+  "id": 228,
+  "name": "九六式艦戦改",
+  "chinese_name": "九六式舰战改"
+ },
+ {
+  "id": 229,
+  "name": "12.7cm単装高角砲(後期型)",
+  "chinese_name": "12.7cm单装高角炮(后期型)"
+ },
+ {
+  "id": 230,
+  "name": "特大発動艇+戦車第11連隊",
+  "chinese_name": "特大发动艇+战车第11联队"
+ },
+ {
+  "id": 231,
+  "name": "30.5cm三連装砲",
+  "chinese_name": "30.5cm三连装炮"
+ },
+ {
+  "id": 232,
+  "name": "30.5cm三連装砲改",
+  "chinese_name": "30.5cm三连装炮改"
+ },
+ {
+  "id": 233,
+  "name": "F4U-1D",
+  "chinese_name": "F4U-1D"
+ },
+ {
+  "id": 234,
+  "name": "15.5cm三連装副砲改",
+  "chinese_name": "15.5cm三连装副炮改"
+ },
+ {
+  "id": 235,
+  "name": "15.5cm三連装砲改",
+  "chinese_name": "15.5cm三连装炮改"
+ },
+ {
+  "id": 236,
+  "name": "41cm三連装砲改",
+  "chinese_name": "41cm三连装炮改"
+ },
+ {
+  "id": 237,
+  "name": "瑞雲(六三四空/熟練)",
+  "chinese_name": "瑞云(六三四空/熟练)"
+ },
+ {
+  "id": 238,
+  "name": "零式水上偵察機11型乙",
+  "chinese_name": "零式水上侦察机11型乙"
+ },
+ {
+  "id": 239,
+  "name": "零式水上偵察機11型乙(熟練)",
+  "chinese_name": "零式水上侦察机11型乙(熟练)"
+ },
+ {
+  "id": 240,
+  "name": "22号対水上電探改四(後期調整型)",
+  "chinese_name": "22号对水上电探改四(后期调整型)"
+ },
+ {
+  "id": 241,
+  "name": "戦闘糧食(特別なおにぎり)",
+  "chinese_name": "战斗粮食(特制饭团)"
+ },
+ {
+  "id": 242,
+  "name": "Swordfish",
+  "chinese_name": "Swordfish"
+ },
+ {
+  "id": 243,
+  "name": "Swordfish Mk.II(熟練)",
+  "chinese_name": "Swordfish Mk.II(熟练)"
+ },
+ {
+  "id": 244,
+  "name": "Swordfish Mk.III(熟練)",
+  "chinese_name": "Swordfish Mk.III(熟练)"
+ },
+ {
+  "id": 245,
+  "name": "38cm四連装砲",
+  "chinese_name": "38cm四连装炮"
+ },
+ {
+  "id": 246,
+  "name": "38cm四連装砲改",
+  "chinese_name": "38cm四连装炮改"
+ },
+ {
+  "id": 247,
+  "name": "15.2cm三連装砲",
+  "chinese_name": "15.2cm三连装炮"
+ },
+ {
+  "id": 248,
+  "name": "Skua",
+  "chinese_name": "Skua"
+ },
+ {
+  "id": 249,
+  "name": "Fulmar",
+  "chinese_name": "Fulmar"
+ },
+ {
+  "id": 250,
+  "name": "Spitfire Mk.I",
+  "chinese_name": "Spitfire Mk.I"
+ },
+ {
+  "id": 251,
+  "name": "Spitfire Mk.V",
+  "chinese_name": "Spitfire Mk.V"
+ },
+ {
+  "id": 252,
+  "name": "Seafire Mk.III改",
+  "chinese_name": "Seafire Mk.III改"
+ },
+ {
+  "id": 253,
+  "name": "Spitfire Mk.IX(熟練)",
+  "chinese_name": "Spitfire Mk.IX(熟练)"
+ },
+ {
+  "id": 254,
+  "name": "F6F-3N",
+  "chinese_name": "F6F-3N"
+ },
+ {
+  "id": 255,
+  "name": "F6F-5N",
+  "chinese_name": "F6F-5N"
+ },
+ {
+  "id": 256,
+  "name": "TBF",
+  "chinese_name": "TBF"
+ },
+ {
+  "id": 257,
+  "name": "TBM-3D",
+  "chinese_name": "TBM-3D"
+ },
+ {
+  "id": 258,
+  "name": "夜間作戦航空要員",
+  "chinese_name": "夜间作战航空要员"
+ },
+ {
+  "id": 259,
+  "name": "夜間作戦航空要員+熟練甲板員",
+  "chinese_name": "夜间作战航空要员+熟练甲板员"
+ },
+ {
+  "id": 260,
+  "name": "Type124 ASDIC",
+  "chinese_name": "Type124 ASDIC"
+ },
+ {
+  "id": 261,
+  "name": "Type144/147 ASDIC",
+  "chinese_name": "Type144/147 ASDIC"
+ },
+ {
+  "id": 262,
+  "name": "HF/DF + Type144/147 ASDIC",
+  "chinese_name": "HF/DF + Type144/147 ASDIC"
+ },
+ {
+  "id": 263,
+  "name": "紫電改(三四三空) 戦闘301",
+  "chinese_name": "紫电改(三四三空) 战斗301"
+ },
+ {
+  "id": 264,
+  "name": "紫電改(三四三空) 戦闘701",
+  "chinese_name": "紫电改(三四三空) 战斗701"
+ },
+ {
+  "id": 265,
+  "name": "紫電改(三四三空) 戦闘407",
+  "chinese_name": "紫电改(三四三空) 战斗407"
+ },
+ {
+  "id": 266,
+  "name": "12.7cm連装砲C型改二",
+  "chinese_name": "12.7cm连装炮C型改二"
+ },
+ {
+  "id": 267,
+  "name": "12.7cm連装砲D型改二",
+  "chinese_name": "12.7cm连装炮D型改二"
+ },
+ {
+  "id": 268,
+  "name": "北方迷彩(+北方装備)",
+  "chinese_name": "北方迷彩(+北方装备)"
+ },
+ {
+  "id": 269,
+  "name": "試製東海",
+  "chinese_name": "试制东海"
+ },
+ {
+  "id": 270,
+  "name": "東海(九〇一空)",
+  "chinese_name": "东海(九〇一空)"
+ },
+ {
+  "id": 271,
+  "name": "紫電改四",
+  "chinese_name": "紫电改四"
+ },
+ {
+  "id": 272,
+  "name": "遊撃部隊 艦隊司令部",
+  "chinese_name": "游击部队 舰队司令部"
+ },
+ {
+  "id": 273,
+  "name": "彩雲(偵四)",
+  "chinese_name": "彩云(侦四)"
+ },
+ {
+  "id": 274,
+  "name": "12cm30連装噴進砲改二",
+  "chinese_name": "12cm30连装喷进炮改二"
+ },
+ {
+  "id": 275,
+  "name": "10cm連装高角砲改+増設機銃",
+  "chinese_name": "10cm连装高角炮改+增设机铳"
+ },
+ {
+  "id": 276,
+  "name": "46cm三連装砲改",
+  "chinese_name": "46cm三连装炮改"
+ },
+ {
+  "id": 277,
+  "name": "FM-2",
+  "chinese_name": "FM-2"
+ },
+ {
+  "id": 278,
+  "name": "SKレーダー",
+  "chinese_name": "SK 雷达"
+ },
+ {
+  "id": 279,
+  "name": "SK＋SGレーダー",
+  "chinese_name": "SK&SG 雷达"
+ },
+ {
+  "id": 280,
+  "name": "QF 4.7inch砲 Mk.XII改",
+  "chinese_name": "QF 4.7inch炮 Mk.XII改"
+ },
+ {
+  "id": 281,
+  "name": "51cm連装砲",
+  "chinese_name": "51cm连装炮"
+ },
+ {
+  "id": 282,
+  "name": "130mm B-13連装砲",
+  "chinese_name": "130mm B-13连装炮"
+ },
+ {
+  "id": 283,
+  "name": "533mm 三連装魚雷",
+  "chinese_name": "533mm 三连装鱼雷"
+ },
+ {
+  "id": 284,
+  "name": "5inch単装砲 Mk.30",
+  "chinese_name": "5inch单装炮 Mk.30"
+ },
+ {
+  "id": 285,
+  "name": "61cm三連装(酸素)魚雷後期型",
+  "chinese_name": "61cm三连装(酸素)鱼雷后期型"
+ },
+ {
+  "id": 286,
+  "name": "61cm四連装(酸素)魚雷後期型",
+  "chinese_name": "61cm四连装(酸素)鱼雷后期型"
+ },
+ {
+  "id": 287,
+  "name": "三式爆雷投射機 集中配備",
+  "chinese_name": "三式爆雷投射机 集中配备"
+ },
+ {
+  "id": 288,
+  "name": "試製15cm9連装対潜噴進砲",
+  "chinese_name": "试制15cm9连装对潜喷进炮"
+ },
+ {
+  "id": 289,
+  "name": "35.6cm三連装砲改(ダズル迷彩仕様)",
+  "chinese_name": "35.6cm三连装炮改(炫光迷彩规格)"
+ },
+ {
+  "id": 290,
+  "name": "41cm三連装砲改二",
+  "chinese_name": "41cm三连装炮改二"
+ },
+ {
+  "id": 291,
+  "name": "彗星二二型(六三四空)",
+  "chinese_name": "彗星二二型(六三四空)"
+ },
+ {
+  "id": 292,
+  "name": "彗星二二型(六三四空/熟練)",
+  "chinese_name": "彗星二二型(六三四空/熟练)"
+ },
+ {
+  "id": 293,
+  "name": "12cm単装砲改二",
+  "chinese_name": "12cm单装炮改二"
+ },
+ {
+  "id": 294,
+  "name": "12.7cm連装砲A型改二",
+  "chinese_name": "12.7cm连装炮A型改二"
+ },
+ {
+  "id": 295,
+  "name": "12.7cm連装砲A型改三(戦時改修)+高射装置",
+  "chinese_name": "12.7cm连装炮A型改三(战时改修)+高射装置"
+ },
+ {
+  "id": 296,
+  "name": "12.7cm連装砲B型改四(戦時改修)+高射装置",
+  "chinese_name": "12.7cm连装炮B型改四(战时改修)+高射装置"
+ },
+ {
+  "id": 297,
+  "name": "12.7cm連装砲A型",
+  "chinese_name": "12.7cm连装炮A型"
+ },
+ {
+  "id": 298,
+  "name": "16inch Mk.I三連装砲",
+  "chinese_name": "16inch Mk.I三连装炮"
+ },
+ {
+  "id": 299,
+  "name": "16inch Mk.I三連装砲+AFCT改",
+  "chinese_name": "16inch Mk.I三连装炮+AFCT改"
+ },
+ {
+  "id": 300,
+  "name": "16inch Mk.I三連装砲改+FCR type284",
+  "chinese_name": "16inch Mk.I三连装炮改+FCR type284"
+ },
+ {
+  "id": 301,
+  "name": "20連装7inch UP Rocket Launchers",
+  "chinese_name": "20连装7inch UP Rocket Launchers"
+ },
+ {
+  "id": 302,
+  "name": "九七式艦攻(九三一空/熟練)",
+  "chinese_name": "九七式舰攻(九三一空/熟练)"
+ },
+ {
+  "id": 303,
+  "name": "Bofors15.2cm連装砲 Model1930",
+  "chinese_name": "Bofors 15.2cm连装炮 Model 1930"
+ },
+ {
+  "id": 304,
+  "name": "S9 Osprey",
+  "chinese_name": "S9 Osprey"
+ },
+ {
+  "id": 305,
+  "name": "Ju87C改二(KMX搭載機)",
+  "chinese_name": "Ju87C改二(KMX搭载机)"
+ },
+ {
+  "id": 306,
+  "name": "Ju87C改二(KMX搭載機/熟練)",
+  "chinese_name": "Ju87C改二(KMX搭载机/熟练)"
+ },
+ {
+  "id": 307,
+  "name": "GFCS Mk.37",
+  "chinese_name": "GFCS Mk.37"
+ },
+ {
+  "id": 308,
+  "name": "5inch単装砲 Mk.30改+GFCS Mk.37",
+  "chinese_name": "5inch单装炮 Mk.30改+GFCS Mk.37"
+ },
+ {
+  "id": 309,
+  "name": "甲標的 丙型",
+  "chinese_name": "甲标的 丙型"
+ },
+ {
+  "id": 310,
+  "name": "14cm連装砲改",
+  "chinese_name": "14cm连装炮改"
+ },
+ {
+  "id": 311,
+  "name": "二式陸上偵察機",
+  "chinese_name": "二式陆上侦察机"
+ },
+ {
+  "id": 312,
+  "name": "二式陸上偵察機(熟練)",
+  "chinese_name": "二式陆上侦察机(熟练)"
+ },
+ {
+  "id": 313,
+  "name": "5inch単装砲 Mk.30改",
+  "chinese_name": "5inch单装炮 Mk.30改"
+ },
+ {
+  "id": 314,
+  "name": "533mm五連装魚雷(初期型)",
+  "chinese_name": "533mm五连装鱼雷(初期型)"
+ },
+ {
+  "id": 315,
+  "name": "SG レーダー(初期型)",
+  "chinese_name": "SG雷达(初期型)"
+ },
+ {
+  "id": 316,
+  "name": "Re.2001 CB改",
+  "chinese_name": "Re.2001 CB改"
+ },
+ {
+  "id": 317,
+  "name": "三式弾改",
+  "chinese_name": "三式弹改"
+ },
+ {
+  "id": 318,
+  "name": "41cm連装砲改二",
+  "chinese_name": "41cm连装炮改二"
+ },
+ {
+  "id": 319,
+  "name": "彗星一二型(六三四空/三号爆弾搭載機)",
+  "chinese_name": "彗星一二型(六三四空/三号爆弹搭载机)"
+ },
+ {
+  "id": 320,
+  "name": "彗星一二型(三一号光電管爆弾搭載機)",
+  "chinese_name": "彗星一二型(三一号光电管爆弹搭载机)"
+ },
+ {
+  "id": 322,
+  "name": "瑞雲改二(六三四空)",
+  "chinese_name": "瑞云改二(六三四空)"
+ },
+ {
+  "id": 323,
+  "name": "瑞雲改二(六三四空/熟練)",
+  "chinese_name": "瑞云改二(六三四空/熟练)"
+ },
+ {
+  "id": 324,
+  "name": "オ号観測機改",
+  "chinese_name": "Ｏ号观测机改"
+ },
+ {
+  "id": 325,
+  "name": "オ号観測機改二",
+  "chinese_name": "Ｏ号观测机改二"
+ },
+ {
+  "id": 326,
+  "name": "S-51J",
+  "chinese_name": "S-51J"
+ },
+ {
+  "id": 327,
+  "name": "S-51J改",
+  "chinese_name": "S-51J改"
+ },
+ {
+  "id": 328,
+  "name": "35.6cm連装砲改",
+  "chinese_name": "35.6cm连装炮改"
+ },
+ {
+  "id": 329,
+  "name": "35.6cm連装砲改二",
+  "chinese_name": "35.6cm连装炮改二"
+ },
+ {
+  "id": 330,
+  "name": "16inch Mk.I連装砲",
+  "chinese_name": "16inch Mk.I连装炮"
+ },
+ {
+  "id": 331,
+  "name": "16inch Mk.V連装砲",
+  "chinese_name": "16inch Mk.V连装炮"
+ },
+ {
+  "id": 332,
+  "name": "16inch Mk.VIII連装砲改",
+  "chinese_name": "16inch Mk.VIII连装炮改"
+ },
+ {
+  "id": 333,
+  "name": "烈風改",
+  "chinese_name": "烈风改"
+ },
+ {
+  "id": 334,
+  "name": "烈風改(三五二空/熟練)",
+  "chinese_name": "烈风改(三五二空/熟练)"
+ },
+ {
+  "id": 335,
+  "name": "烈風改(試製艦載型)",
+  "chinese_name": "烈风改(试制舰载型)"
+ },
+ {
+  "id": 336,
+  "name": "烈風改二",
+  "chinese_name": "烈风改二"
+ },
+ {
+  "id": 337,
+  "name": "烈風改二(一航戦/熟練)",
+  "chinese_name": "烈风改二(一航战/熟练)"
+ },
+ {
+  "id": 338,
+  "name": "烈風改二戊型",
+  "chinese_name": "烈风改二戊型"
+ },
+ {
+  "id": 339,
+  "name": "烈風改二戊型(一航戦/熟練)",
+  "chinese_name": "烈风改二戊型(一航战/熟练)"
+ },
+ {
+  "id": 340,
+  "name": "152mm/55 三連装速射砲",
+  "chinese_name": "152mm/55三连装速射炮"
+ },
+ {
+  "id": 341,
+  "name": "152mm/55 三連装速射砲改",
+  "chinese_name": "152mm/55三连装速射炮改"
+ },
+ {
+  "id": 342,
+  "name": "流星改(一航戦)",
+  "chinese_name": "流星改(一航战)"
+ },
+ {
+  "id": 343,
+  "name": "流星改(一航戦/熟練)",
+  "chinese_name": "流星改(一航战/熟练)"
+ },
+ {
+  "id": 344,
+  "name": "九七式艦攻改 試製三号戊型(空六号電探改装備機)",
+  "chinese_name": "九七式舰攻改 试制三号戊型(空六号电探改装备机)"
+ },
+ {
+  "id": 345,
+  "name": "九七式艦攻改(熟練) 試製三号戊型(空六号電探改装備機)",
+  "chinese_name": "九七式舰攻改(熟练) 试制三号戊型(空六号电探改装备机)"
+ },
+ {
+  "id": 346,
+  "name": "二式12cm迫撃砲改",
+  "chinese_name": "二式12cm迫击炮改"
+ },
+ {
+  "id": 347,
+  "name": "二式12cm迫撃砲改 集中配備",
+  "chinese_name": "二式12cm迫击炮改 集中配备"
+ },
+ {
+  "id": 348,
+  "name": "艦載型 四式20cm対地噴進砲",
+  "chinese_name": "舰载型 四式20cm对地喷进炮"
+ },
+ {
+  "id": 349,
+  "name": "四式20cm対地噴進砲 集中配備",
+  "chinese_name": "四式20cm对地喷进炮 集中配备"
+ },
+ {
+  "id": 350,
+  "name": "Me163B",
+  "chinese_name": "Me163B"
+ },
+ {
+  "id": 351,
+  "name": "試製 秋水",
+  "chinese_name": "试制秋水"
+ },
+ {
+  "id": 352,
+  "name": "秋水",
+  "chinese_name": "秋水"
+ },
+ {
+  "id": 353,
+  "name": "Fw190 A-5改(熟練)",
+  "chinese_name": "Fw190 A-5改(熟练)"
+ },
+ {
+  "id": 354,
+  "name": "Fw190 D-9",
+  "chinese_name": "Fw190 D-9"
+ },
+ {
+  "id": 355,
+  "name": "M4A1 DD",
+  "chinese_name": "M4A1 DD"
+ },
+ {
+  "id": 356,
+  "name": "8inch三連装砲 Mk.9",
+  "chinese_name": "8inch三连装炮 Mk.9"
+ },
+ {
+  "id": 357,
+  "name": "8inch三連装砲 Mk.9 mod.2",
+  "chinese_name": "8inch三连装炮 Mk.9 mod.2"
+ },
+ {
+  "id": 358,
+  "name": "5inch 単装高角砲群",
+  "chinese_name": "5inch单装高角炮群"
+ },
+ {
+  "id": 359,
+  "name": "6inch 連装速射砲 Mk.XXI",
+  "chinese_name": "6inch连装速射炮 Mk.XXI"
+ },
+ {
+  "id": 360,
+  "name": "Bofors 15cm連装速射砲 Mk.9 Model 1938",
+  "chinese_name": "Bofors 15cm连装速射炮 Mk.9 Model 1938"
+ },
+ {
+  "id": 361,
+  "name": "Bofors 15cm連装速射砲 Mk.9改+単装速射砲 Mk.10改 Model 1938",
+  "chinese_name": "Bofors 15cm连装速射炮 Mk.9改+单装速射炮 Mk.10改 Model 1938"
+ },
+ {
+  "id": 362,
+  "name": "5inch連装両用砲(集中配備)",
+  "chinese_name": "5inch连装两用炮(集中配备)"
+ },
+ {
+  "id": 363,
+  "name": "GFCS Mk.37+5inch連装両用砲(集中配備)",
+  "chinese_name": "GFCS Mk.37+5inch连装两用炮(集中配备)"
+ },
+ {
+  "id": 364,
+  "name": "甲標的 丁型改(蛟龍改)",
+  "chinese_name": "甲标的 丁型改(蛟龙改)"
+ },
+ {
+  "id": 365,
+  "name": "一式徹甲弾改",
+  "chinese_name": "一式彻甲弹改"
+ },
+ {
+  "id": 366,
+  "name": "12.7cm連装砲D型改三",
+  "chinese_name": "12.7cm连装炮D型改三"
+ },
+ {
+  "id": 367,
+  "name": "Swordfish(水上機型)",
+  "chinese_name": "Swordfish(水上机型)"
+ },
+ {
+  "id": 368,
+  "name": "Swordfish Mk.III改(水上機型)",
+  "chinese_name": "Swordfish Mk.III改(水上机型)"
+ },
+ {
+  "id": 369,
+  "name": "Swordfish Mk.III改(水上機型/熟練)",
+  "chinese_name": "Swordfish Mk.III改(水上机型/熟练)"
+ },
+ {
+  "id": 370,
+  "name": "Swordfish Mk.II改(水偵型)",
+  "chinese_name": "Swordfish Mk.II改(水侦型)"
+ },
+ {
+  "id": 371,
+  "name": "Fairey Seafox改",
+  "chinese_name": "Fairey Seafox改"
+ },
+ {
+  "id": 372,
+  "name": "天山一二型甲",
+  "chinese_name": "天山一二型甲"
+ },
+ {
+  "id": 373,
+  "name": "天山一二型甲改(空六号電探改装備機)",
+  "chinese_name": "天山一二型甲改(空六号电探改装备机)"
+ },
+ {
+  "id": 374,
+  "name": "天山一二型甲改(熟練/空六号電探改装備機)",
+  "chinese_name": "天山一二型甲改(熟练/空六号电探改装备机)"
+ },
+ {
+  "id": 375,
+  "name": "XF5U",
+  "chinese_name": "XF5U"
+ },
+ {
+  "id": 376,
+  "name": "533mm五連装魚雷(後期型)",
+  "chinese_name": "533mm五连装鱼雷(后期型)"
+ },
+ {
+  "id": 377,
+  "name": "RUR-4A Weapon Alpha改",
+  "chinese_name": "RUR-4A Weapon Alpha改"
+ },
+ {
+  "id": 378,
+  "name": "対潜短魚雷(試作初期型)",
+  "chinese_name": "对潜短鱼雷(试做初期型)"
+ },
+ {
+  "id": 379,
+  "name": "12.7cm単装高角砲改二",
+  "chinese_name": "12.7cm单装高角炮改二"
+ },
+ {
+  "id": 380,
+  "name": "12.7cm連装高角砲改二",
+  "chinese_name": "12.7cm连装高角炮改二"
+ },
+ {
+  "id": 381,
+  "name": "16inch三連装砲 Mk.6",
+  "chinese_name": "16inch三连装炮 Mk.6"
+ },
+ {
+  "id": 382,
+  "name": "12cm単装高角砲E型",
+  "chinese_name": "12cm单装高角炮E型"
+ },
+ {
+  "id": 383,
+  "name": "後期型53cm艦首魚雷(8門)",
+  "chinese_name": "后期型53cm舰首鱼雷(8门)"
+ },
+ {
+  "id": 384,
+  "name": "後期型潜水艦搭載電探&逆探",
+  "chinese_name": "后期型潜艇搭载电探&逆探"
+ },
+ {
+  "id": 385,
+  "name": "16inch三連装砲 Mk.6 mod.2",
+  "chinese_name": "16inch三连装炮 Mk.6 mod.2"
+ },
+ {
+  "id": 386,
+  "name": "6inch三連装速射砲 Mk.16",
+  "chinese_name": "6inch三连装速射炮Mk.16"
+ },
+ {
+  "id": 387,
+  "name": "6inch三連装速射砲 Mk.16 mod.2",
+  "chinese_name": "6inch三连装速射炮Mk.16 mod.2"
+ },
+ {
+  "id": 388,
+  "name": "銀河(江草隊)",
+  "chinese_name": "银河(江草队)"
+ },
+ {
+  "id": 389,
+  "name": "TBM-3W ＋ 3S",
+  "chinese_name": "TBM-3W+3S"
+ },
+ {
+  "id": 390,
+  "name": "16inch三連装砲 Mk.6+GFCS",
+  "chinese_name": "16inch三连装炮 Mk.6+GFCS"
+ },
+ {
+  "id": 391,
+  "name": "九九式艦爆二二型",
+  "chinese_name": "九九式舰爆二二型"
+ },
+ {
+  "id": 392,
+  "name": "九九式艦爆二二型(熟練)",
+  "chinese_name": "九九式舰爆二二型(熟练)"
+ },
+ {
+  "id": 393,
+  "name": "120mm/50 連装砲 mod.1936",
+  "chinese_name": "120mm/50 连装炮 mod.1936"
+ },
+ {
+  "id": 394,
+  "name": "120mm/50 連装砲改 A.mod.1937",
+  "chinese_name": "120mm/50 连装炮改 A.mod.1937"
+ },
+ {
+  "id": 395,
+  "name": "深山",
+  "chinese_name": "深山"
+ },
+ {
+  "id": 396,
+  "name": "深山改",
+  "chinese_name": "深山改"
+ },
+ {
+  "id": 397,
+  "name": "現地改装12.7cm連装高角砲",
+  "chinese_name": "现地改装12.7cm连装高角炮"
+ },
+ {
+  "id": 398,
+  "name": "現地改装10cm連装高角砲",
+  "chinese_name": "现地改装10cm连装高角炮"
+ },
+ {
+  "id": 399,
+  "name": "6inch Mk.XXIII三連装砲",
+  "chinese_name": "6inch Mk.XXIII三连装炮"
+ },
+ {
+  "id": 400,
+  "name": "533mm 三連装魚雷(53-39型)",
+  "chinese_name": "533mm三连装鱼雷(53-39型)"
+ },
+ {
+  "id": 401,
+  "name": "Do 17 Z-2",
+  "chinese_name": "Do 17 Z-2"
+ },
+ {
+  "id": 402,
+  "name": "寒冷地装備&甲板要員",
+  "chinese_name": "寒冷地装备&甲板要员"
+ },
+ {
+  "id": 403,
+  "name": "四式重爆 飛龍",
+  "chinese_name": "四式重爆 飞龙"
+ },
+ {
+  "id": 404,
+  "name": "四式重爆 飛龍(熟練)",
+  "chinese_name": "四式重爆 飞龙(熟练)"
+ },
+ {
+  "id": 405,
+  "name": "Do 217 E-5+Hs293初期型",
+  "chinese_name": "Do 217 E-5+Hs293初期型"
+ },
+ {
+  "id": 406,
+  "name": "Do 217 K-2+Fritz-X",
+  "chinese_name": "Do 217 K-2+Fritz-X"
+ },
+ {
+  "id": 407,
+  "name": "15.2cm連装砲改二",
+  "chinese_name": "15.2cm连装炮改二"
+ },
+ {
+  "id": 408,
+  "name": "装甲艇(AB艇)",
+  "chinese_name": "装甲艇(AB艇)"
+ },
+ {
+  "id": 409,
+  "name": "武装大発",
+  "chinese_name": "武装大发"
+ },
+ {
+  "id": 410,
+  "name": "21号对空电探改二",
+  "chinese_name": "21号对空电探改二"
+ },
+ {
+  "id": 411,
+  "name": "42号对空电探改二",
+  "chinese_name": "42号对空电探改二"
+ },
+ {
+  "id": 412,
+  "name": "水雷戦隊 熟練見張員",
+  "chinese_name": "水雷战队 熟练见张员"
+ },
+ {
+  "id": 413,
+  "name": "精鋭水雷戦隊 司令部",
+  "chinese_name": "精锐水雷战队 司令部"
+ },
+ {
+  "id": 414,
+  "name": "SOC Seagull",
+  "chinese_name": "SOC Seagull"
+ },
+ {
+  "id": 415,
+  "name": "SO3C Seamew改",
+  "chinese_name": "SO3C Seamew改"
+ },
+ {
+  "id": 416,
+  "name": "零式艦戦21型(台南空)",
+  "chinese_name": "零式舰战21型(台南空)"
+ },
+ {
+  "id": 417,
+  "name": "零式艦戦32型(台南空)",
+  "chinese_name": "零式舰战32型(台南空)"
+ },
+ {
+  "id": 418,
+  "name": "零式艦戦22型(251空)",
+  "chinese_name": "零式舰战22型(251空)"
+ },
+ {
+  "id": 419,
+  "name": "SBD-5",
+  "chinese_name": "SBD-5"
+ },
+ {
+  "id": 420,
+  "name": "SB2C-3",
+  "chinese_name": "SB2C-3"
+ },
+ {
+  "id": 421,
+  "name": "SB2C-5",
+  "chinese_name": "SB2C-5"
+ },
+ {
+  "id": 422,
+  "name": "FR-1 Fireball",
+  "chinese_name": "FR-1 Fireball"
+ },
+ {
+  "id": 423,
+  "name": "Fulmar(戦闘偵察/熟練)",
+  "chinese_name": "Fulmar(战斗侦察/熟练)"
+ },
+ {
+  "id": 424,
+  "name": "Barracuda Mk.II",
+  "chinese_name": "Barracuda Mk.II"
+ },
+ {
+  "id": 425,
+  "name": "Barracuda Mk.III",
+  "chinese_name": "Barracuda Mk.III"
+ },
+ {
+  "id": 426,
+  "name": "305mm/46 連装砲",
+  "chinese_name": "305mm/46 连装炮"
+ },
+ {
+  "id": 427,
+  "name": "305mm/46 三連装砲",
+  "chinese_name": "305mm/46 三连装炮"
+ },
+ {
+  "id": 428,
+  "name": "320mm/44 連装砲",
+  "chinese_name": "320mm/44 连装炮"
+ },
+ {
+  "id": 429,
+  "name": "320mm/44 三連装砲",
+  "chinese_name": "320mm/44 三连装炮"
+ },
+ {
+  "id": 430,
+  "name": "65mm/64 単装速射砲改",
+  "chinese_name": "65mm/64 单装速射炮改"
+ },
+ {
+  "id": 431,
+  "name": "SM.79",
+  "chinese_name": "SM.79"
+ },
+ {
+  "id": 432,
+  "name": "SM.79 bis",
+  "chinese_name": "SM.79 bis"
+ },
+ {
+  "id": 433,
+  "name": "SM.79 bis(熟練)",
+  "chinese_name": "SM.79 bis(熟练)"
+ },
+ {
+  "id": 434,
+  "name": "Corsair Mk.II",
+  "chinese_name": "Corsair Mk.II"
+ },
+ {
+  "id": 435,
+  "name": "Corsair Mk.II(Ace)",
+  "chinese_name": "Corsair Mk.II(Ace)"
+ },
+ {
+  "id": 436,
+  "name": "大発動艇(II号戦車/北アフリカ仕様)",
+  "chinese_name": "大发动艇(二号战车/北非制式)"
+ },
+ {
+  "id": 437,
+  "name": "試製 陣風",
+  "chinese_name": "试制 阵风"
+ },
+ {
+  "id": 438,
+  "name": "三式水中探信儀改",
+  "chinese_name": "三式水中探信仪改"
+ },
+ {
+  "id": 439,
+  "name": "Hedgehog(初期型)",
+  "chinese_name": "Hedgehog(初期型)"
+ },
+ {
+  "id": 440,
+  "name": "21inch艦首魚雷発射管6門(初期型)",
+  "chinese_name": "21inch舰首鱼雷发射管6门(初期型)"
+ },
+ {
+  "id": 441,
+  "name": "21inch艦首魚雷発射管6門(後期型)",
+  "chinese_name": "21inch舰首鱼雷发射管6门(后期型)"
+ },
+ {
+  "id": 442,
+  "name": "潜水艦後部魚雷発射管4門(初期型)",
+  "chinese_name": "潜水舰后部鱼雷发射管4门(初期型)"
+ },
+ {
+  "id": 443,
+  "name": "潜水艦後部魚雷発射管4門(後期型)",
+  "chinese_name": "潜水舰后部鱼雷发射管4门(后期型)"
+ },
+ {
+  "id": 444,
+  "name": "四式重爆 飛龍+イ号一型甲 誘導弾",
+  "chinese_name": "四式重爆 飞龙+I号一型甲 诱导弹"
+ },
+ {
+  "id": 445,
+  "name": "二式複戦 屠龍",
+  "chinese_name": "二式复战 屠龙"
+ },
+ {
+  "id": 446,
+  "name": "二式複戦 屠龍 丙型",
+  "chinese_name": "二式复战 屠龙 丙型"
+ },
+ {
+  "id": 447,
+  "name": "零式艦戦64型(複座KMX搭載機)",
+  "chinese_name": "零式舰战64型(复座KMX搭载机)"
+ },
+ {
+  "id": 449,
+  "name": "特大発動艇+一式砲戦車",
+  "chinese_name": "特大发动艇+一式炮战车"
+ },
+ {
+  "id": 450,
+  "name": "13号対空電探改(後期型)",
+  "chinese_name": "13号对空电探改(后期型)"
+ },
+ {
+  "id": 451,
+  "name": "三式指揮連絡機改",
+  "chinese_name": "三式指挥联络机改"
+ },
+ {
+  "id": 452,
+  "name": "キ96",
+  "chinese_name": "Ki-96"
+ },
+ {
+  "id": 453,
+  "name": "キ102乙",
+  "chinese_name": "Ki-102乙"
+ },
+ {
+  "id": 454,
+  "name": "キ102乙改+イ号一型乙 誘導弾",
+  "chinese_name": "Ki-102乙改+I号一型乙 诱导弹"
+ },
+ {
+  "id": 455,
+  "name": "試製 長12.7cm連装砲A型改四",
+  "chinese_name": "试制 长12.7cm连装炮A型改四"
+ },
+ {
+  "id": 456,
+  "name": "SG レーダー(後期型)",
+  "chinese_name": "SG雷达(后期型)"
+ },
+ {
+  "id": 457,
+  "name": "後期型艦首魚雷(4門)",
+  "chinese_name": "后期型舰首鱼雷(4门)"
+ },
+ {
+  "id": 458,
+  "name": "後期型電探&逆探+シュノーケル装備",
+  "chinese_name": "后期型电探&逆探+通气管装备"
+ },
+ {
+  "id": 459,
+  "name": "B-25",
+  "chinese_name": "B-25"
+ },
+ {
+  "id": 460,
+  "name": "15m二重測距儀改+21号電探改二+熟練射撃指揮所",
+  "chinese_name": "15m二重测距仪改+21号电探改二+熟练射击指挥所"
+ },
+ {
+  "id": 461,
+  "name": "熟練聴音員+後期型艦首魚雷(4門)",
+  "chinese_name": "熟练听音员+后期型舰首鱼雷(4门)"
+ },
+ {
+  "id": 463,
+  "name": "15.5cm三連装副砲改二",
+  "chinese_name": "15.5cm三连装副炮改二"
+ },
+ {
+  "id": 464,
+  "name": "10cm連装高角砲群 集中配備",
+  "chinese_name": "10cm连装高角炮群 集中配备"
+ },
+ {
+  "id": 465,
+  "name": "試製51cm三連装砲",
+  "chinese_name": "试制51cm三连装炮"
+ },
+ {
+  "id": 466,
+  "name": "流星改(熟練)",
+  "chinese_name": "流星改(熟练)"
+ },
+ {
+  "id": 467,
+  "name": "5inch連装砲(副砲配置)集中配備",
+  "chinese_name": "5inch连装炮(副炮配置) 集中配备"
+ },
+ {
+  "id": 468,
+  "name": "38cm四連装砲改 deux",
+  "chinese_name": "38cm四连装炮改 deux"
+ },
+ {
+  "id": 469,
+  "name": "零式水上偵察機11型乙改(夜偵)",
+  "chinese_name": "零式水上侦察机11型乙改(夜侦)"
+ },
+ {
+  "id": 470,
+  "name": "12.7cm連装砲C型改三",
+  "chinese_name": "12.7cm连装炮C型改三"
+ },
+ {
+  "id": 471,
+  "name": "Loire 130M",
+  "chinese_name": "Loire 130M"
+ },
+ {
+  "id": 472,
+  "name": "Mk.32 対潜魚雷(Mk.2落射機)",
+  "chinese_name": "Mk.32 对潜鱼雷(Mk.2 落射机)"
+ },
+ {
+  "id": 473,
+  "name": "F4U-2 Night Corsair",
+  "chinese_name": "F4U-2 Night Corsair"
+ },
+ {
+  "id": 474,
+  "name": "F4U-4",
+  "chinese_name": "F4U-4"
+ },
+ {
+  "id": 475,
+  "name": "AU-1",
+  "chinese_name": "AU-1"
+ },
+ {
+  "id": 476,
+  "name": "F4U-7",
+  "chinese_name": "F4U-7"
+ },
+ {
+  "id": 477,
+  "name": "熟練甲板要員",
+  "chinese_name": "熟练甲板要员"
+ },
+ {
+  "id": 478,
+  "name": "熟練甲板要員+航空整備員",
+  "chinese_name": "熟练甲板要员+航空整备员"
+ },
+ {
+  "id": 479,
+  "name": "Mosquito FB Mk.VI",
+  "chinese_name": "Mosquito FB Mk.VI"
+ },
+ {
+  "id": 480,
+  "name": "Mosquito PR Mk.IV",
+  "chinese_name": "Mosquito PR Mk.IV"
+ },
+ {
+  "id": 481,
+  "name": "Mosquito TR Mk.33",
+  "chinese_name": "Mosquito TR Mk.33"
+ },
+ {
+  "id": 482,
+  "name": "特大発動艇+Ⅲ号戦車(北アフリカ仕様)",
+  "chinese_name": "特大发动艇+三号战车(北非制式)"
+ },
+ {
+  "id": 483,
+  "name": "三式弾改二",
+  "chinese_name": "三式弹改二"
+ },
+ {
+  "id": 484,
+  "name": "四式重爆 飛龍(熟練)+イ号一型甲 誘導弾",
+  "chinese_name": "四式重爆 飞龙(熟练)+I号一型甲 诱导弹"
+ },
+ {
+  "id": 485,
+  "name": "強風改二",
+  "chinese_name": "强风改二"
+ },
+ {
+  "id": 486,
+  "name": "零式艦戦64型(制空戦闘機仕様)",
+  "chinese_name": "零式舰战64型(制空战斗机机型)"
+ },
+ {
+  "id": 487,
+  "name": "零式艦戦64型(熟練爆戦)",
+  "chinese_name": "零式舰战64型(熟练爆战)"
+ },
+ {
+  "id": 488,
+  "name": "二式爆雷改二",
+  "chinese_name": "二式爆雷改二"
+ },
+ {
+  "id": 489,
+  "name": "一式戦 隼II型改(20戦隊)",
+  "chinese_name": "一式战 隼II型改(20战队)"
+ },
+ {
+  "id": 490,
+  "name": "試製 夜間瑞雲(攻撃装備)",
+  "chinese_name": "试制 夜间瑞云(攻击装备)"
+ },
+ {
+  "id": 491,
+  "name": "一式戦 隼III型改(熟練/20戦隊)",
+  "chinese_name": "一式战 隼III型改(熟练/20战队)"
+ },
+ {
+  "id": 492,
+  "name": "零戦52型丙(八幡部隊)",
+  "chinese_name": "零战52型丙(八幡部队)"
+ },
+ {
+  "id": 493,
+  "name": "一式陸攻(八幡部隊)",
+  "chinese_name": "一式陆攻(八幡部队)"
+ },
+ {
+  "id": 494,
+  "name": "特大発動艇+チハ",
+  "chinese_name": "特大发动艇+中三"
+ },
+ {
+  "id": 495,
+  "name": "特大発動艇+チハ改",
+  "chinese_name": "特大发动艇+中三改"
+ },
+ {
+  "id": 496,
+  "name": "陸軍歩兵部隊",
+  "chinese_name": "陆军步兵部队"
+ },
+ {
+  "id": 497,
+  "name": "九七式中戦車(チハ)",
+  "chinese_name": "九七式中战车(中三)"
+ },
+ {
+  "id": 498,
+  "name": "九七式中戦車 新砲塔(チハ改)",
+  "chinese_name": "九七式中战车 新炮塔(中三改)"
+ },
+ {
+  "id": 499,
+  "name": "陸軍歩兵部隊+チハ改",
+  "chinese_name": "陆军步兵部队+中三改"
+ },
+ {
+  "id": 500,
+  "name": "発煙装置(煙幕)",
+  "chinese_name": "发烟装置(烟幕)"
+ },
+ {
+  "id": 501,
+  "name": "発煙装置改(煙幕)",
+  "chinese_name": "发烟装置改(烟幕)"
+ },
+ {
+  "id": 502,
+  "name": "35.6cm連装砲改三(ダズル迷彩仕様)",
+  "chinese_name": "35.6cm连装炮改三(炫光迷彩规格)"
+ },
+ {
+  "id": 503,
+  "name": "35.6cm連装砲改四",
+  "chinese_name": "35.6cm连装炮改四"
+ },
+ {
+  "id": 504,
+  "name": "銀河(熟練)",
+  "chinese_name": "银河(熟练)"
+ },
+ {
+  "id": 505,
+  "name": "25mm対空機銃増備",
+  "chinese_name": "25mm对空机铳增备"
+ },
+ {
+  "id": 506,
+  "name": "電探装備マスト(13号改+22号電探改四)",
+  "chinese_name": "电探装备桅(13号改+22号电探改四)"
+ },
+ {
+  "id": 507,
+  "name": "14inch/45 連装砲",
+  "chinese_name": "14inch/45 连装炮"
+ },
+ {
+  "id": 508,
+  "name": "14inch/45 三連装砲",
+  "chinese_name": "14inch/45 三连装炮"
+ },
+ {
+  "id": 509,
+  "name": "12cm単装高角砲E型改",
+  "chinese_name": "12cm单装高角炮E型改"
+ },
+ {
+  "id": 510,
+  "name": "Walrus",
+  "chinese_name": "Walrus"
+ },
+ {
+  "id": 511,
+  "name": "21inch艦首魚雷発射管4門(初期型)",
+  "chinese_name": "21inch舰首鱼雷发射管4门(初期型)"
+ },
+ {
+  "id": 512,
+  "name": "21inch艦首魚雷発射管4門(後期型)",
+  "chinese_name": "21inch舰首鱼雷发射管4门(后期型)"
+ },
+ {
+  "id": 513,
+  "name": "阻塞気球",
+  "chinese_name": "阻塞气球"
+ },
+ {
+  "id": 514,
+  "name": "特大発動艇+Ⅲ号戦車J型",
+  "chinese_name": "特大发动艇+三号战车J型"
+ },
+ {
+  "id": 515,
+  "name": "Sea Otter",
+  "chinese_name": "Sea Otter"
+ },
+ {
+  "id": 516,
+  "name": "Me 262 A-1a/R1",
+  "chinese_name": "Me 262 A-1a/R1"
+ },
+ {
+  "id": 517,
+  "name": "逆探(E27)+22号対水上電探改四(後期調整型)",
+  "chinese_name": "逆探(E27)+22号对水上电探改四(后期调整型)"
+ },
+ {
+  "id": 518,
+  "name": "14cm連装砲改二",
+  "chinese_name": "14cm连装炮改二"
+ },
+ {
+  "id": 519,
+  "name": "SJレーダー+潜水艦司令塔装備",
+  "chinese_name": "SJ雷达+潜水舰司令塔装备"
+ },
+ {
+  "id": 520,
+  "name": "試製20.3cm(4号)連装砲",
+  "chinese_name": "试制20.3cm(4号)连装炮"
+ },
+ {
+  "id": 521,
+  "name": "紫雲(熟練)",
+  "chinese_name": "紫云(熟练)"
+ },
+ {
+  "id": 522,
+  "name": "零式小型水上機",
+  "chinese_name": "零式小型水上机"
+ },
+ {
+  "id": 523,
+  "name": "零式小型水上機(熟練)",
+  "chinese_name": "零式小型水上机(熟练)"
+ },
+ {
+  "id": 524,
+  "name": "12cm単装高角砲+25mm機銃増備",
+  "chinese_name": "12cm单装高角炮+25mm机铳增备"
+ },
+ {
+  "id": 525,
+  "name": "特四式内火艇",
+  "chinese_name": "特四式内火艇"
+ },
+ {
+  "id": 526,
+  "name": "特四式内火艇改",
+  "chinese_name": "特四式内火艇改"
+ },
+ {
+  "id": 527,
+  "name": "Type281 レーダー",
+  "chinese_name": "Type281 雷达"
+ },
+ {
+  "id": 528,
+  "name": "Type274 射撃管制レーダー",
+  "chinese_name": "Type274 射击管制雷达"
+ },
+ {
+  "id": 529,
+  "name": "12.7cm連装砲C型改三H",
+  "chinese_name": "12.7cm连装炮C型改三H"
+ },
+ {
+  "id": 530,
+  "name": "35.6cm連装砲改三丙",
+  "chinese_name": "35.6cm连装炮改三丙"
+ },
+ {
+  "id": 531,
+  "name": "艦隊通信アンテナ",
+  "chinese_name": "舰队通信天线"
+ },
+ {
+  "id": 532,
+  "name": "通信装置&要員",
+  "chinese_name": "通信装置&要员"
+ },
+ {
+  "id": 533,
+  "name": "10cm連装高角砲改+高射装置改",
+  "chinese_name": "10cm连装高角炮改+高射装置改"
+ },
+ {
+  "id": 534,
+  "name": "13.8cm連装砲",
+  "chinese_name": "13.8cm连装炮"
+ },
+ {
+  "id": 535,
+  "name": "13.8cm連装砲改",
+  "chinese_name": "13.8cm连装炮改"
+ },
+ {
+  "id": 536,
+  "name": "15.2cm三連装主砲",
+  "chinese_name": "15.2cm三连装主炮"
+ },
+ {
+  "id": 537,
+  "name": "15.2cm三連装主砲改",
+  "chinese_name": "15.2cm三连装主炮改"
+ },
+ {
+  "id": 538,
+  "name": "Loire 130M改(熟練)",
+  "chinese_name": "Loire 130M改(熟练)"
+ },
+ {
+  "id": 539,
+  "name": "SOC Seagull 後期型(熟練)",
+  "chinese_name": "SOC Seagull 后期型(熟练)"
+ },
+ {
+  "id": 540,
+  "name": "零式水上偵察機11型甲改二",
+  "chinese_name": "零式水上侦察机11型甲改二"
+ },
+ {
+  "id": 541,
+  "name": "SBD(Yellow Wings)",
+  "chinese_name": "SBD(Yellow Wings)"
+ },
+ {
+  "id": 542,
+  "name": "TBD(Yellow Wings)",
+  "chinese_name": "TBD(Yellow Wings)"
+ },
+ {
+  "id": 543,
+  "name": "SBD VS-2(偵察飛行隊)",
+  "chinese_name": "SBD VS-2(侦察飞行队)"
+ },
+ {
+  "id": 544,
+  "name": "SBD VB-2(爆撃飛行隊)",
+  "chinese_name": "SBD VB-2(爆击飞行队)"
+ },
+ {
+  "id": 545,
+  "name": "天山一二型甲改二(村田隊/電探装備)",
+  "chinese_name": "天山一二型甲改二(村田队/电探装备)"
+ },
+ {
+  "id": 546,
+  "name": "試製 震電(局地戦闘機)",
+  "chinese_name": "试制 震电(局地战斗机)"
+ },
+ {
+  "id": 547,
+  "name": "震電改二(艦戦型改二)",
+  "chinese_name": "震电改二(舰战型改二)"
+ },
+ {
+  "id": 548,
+  "name": "震電改三(試製 噴式震電)",
+  "chinese_name": "震电改三(试制 喷式震电)"
+ },
+ {
+  "id": 549,
+  "name": "三式指揮連絡機改二",
+  "chinese_name": "三式指挥联络机改二"
+ },
+ {
+  "id": 550,
+  "name": "試製 明星(増加試作機)",
+  "chinese_name": "试制 明星(增加试作机)"
+ },
+ {
+  "id": 551,
+  "name": "明星改",
+  "chinese_name": "明星改"
+ },
+ {
+  "id": 552,
+  "name": "九九式練爆二二型改(夜間装備実験機)",
+  "chinese_name": "九九式练爆二二型改(夜间实装实验机)"
+ },
+ {
+  "id": 553,
+  "name": "10cm連装高角砲改",
+  "chinese_name": "10cm连装高角炮改"
+ },
+ {
+  "id": 554,
+  "name": "九七式艦攻改(北東海軍航空隊)",
+  "chinese_name": "九七式舰攻改(北东海军航空队)"
+ },
+ {
+  "id": 555,
+  "name": "18cm/57 三連装主砲",
+  "chinese_name": "18cm/57三连装主炮"
+ },
+ {
+  "id": 556,
+  "name": "10cm/56 単装高角砲(集中配備)",
+  "chinese_name": "10cm/56单装高角炮(集中配备)"
+ },
+ {
+  "id": 557,
+  "name": "零式艦戦62型改(夜間爆戦)",
+  "chinese_name": "零式舰战62型改(夜间爆战)"
+ },
+ {
+  "id": 558,
+  "name": "零式艦戦62型改(熟練/夜間爆戦)",
+  "chinese_name": "零式舰战62型改(熟练/夜间爆战)"
+ },
+ {
+  "id": 559,
+  "name": "Ju87 D-4(Fliegerass)",
+  "chinese_name": "Ju87 D-4(Fliegerass)"
+ },
+ {
+  "id": 560,
+  "name": "Bf109 T-3(G)",
+  "chinese_name": "Bf109 T-3(G)"
+ },
+ {
+  "id": 561,
+  "name": "Ho229",
+  "chinese_name": "Ho229"
+ },
+ {
+  "id": 562,
+  "name": "Do 217 E-5+TV誘導型 Hs293D",
+  "chinese_name": "Do 217 E-5+TV诱导型 Hs293D"
+ },
+ {
+  "id": 564,
+  "name": "21cm単装主砲",
+  "chinese_name": "21cm单装主炮"
+ },
+ {
+  "id": 565,
+  "name": "15cm単装副砲",
+  "chinese_name": "15cm单装副炮"
+ },
+ {
+  "id": 566,
+  "name": "10.2cm三連装副砲",
+  "chinese_name": "10.2cm三连装副炮"
+ },
+ {
+  "id": 567,
+  "name": "Sea Gladiator",
+  "chinese_name": "Sea Gladiator"
+ },
+ {
+  "id": 568,
+  "name": "強風改二(熟練)",
+  "chinese_name": "强风改二(熟练)"
+ },
+ {
+  "id": 569,
+  "name": "三式爆雷投射機改",
+  "chinese_name": "三式爆雷投射机改"
+ },
+ {
+  "id": 570,
+  "name": "流星改(友永隊)",
+  "chinese_name": "流星改(友永队)"
+ },
+ {
+  "id": 571,
+  "name": "53cm連装魚雷改(酸素魚雷)",
+  "chinese_name": "53cm连装鱼雷改(酸素鱼雷)"
+ },
+ {
+  "id": 572,
+  "name": "12.7cm単装高角砲改三",
+  "chinese_name": "12.7cm单装高角炮改三"
+ },
+ {
+  "id": 573,
+  "name": "試製 23号電探改三",
+  "chinese_name": "试制 23号电探改三"
+ },
+ {
+  "id": 574,
+  "name": "SCレーダー改(後期調整型)",
+  "chinese_name": "SC雷达改(后期调整型)"
+ },
+ {
+  "id": 575,
+  "name": "25mm連装機銃(熟練機銃員分隊)",
+  "chinese_name": "25mm连装机铳(熟练机铳员分队)"
+ },
+ {
+  "id": 576,
+  "name": "大発動艇(R35&フランス兵)",
+  "chinese_name": "大发动艇(R35&法国兵)"
+ },
+ {
+  "id": 577,
+  "name": "61cm四連装(酸素)魚雷五型改三",
+  "chinese_name": "61cm四连装(酸素)鱼雷五型改三"
+ },
+ {
+  "id": 578,
+  "name": "SB2U-2",
+  "chinese_name": "SB2U-2"
+ },
+ {
+  "id": 579,
+  "name": "13.8cm単装砲 Modèle 1927",
+  "chinese_name": "13.8cm单装炮 Modèle 1927"
+ },
+ {
+  "id": 580,
+  "name": "55cm三連装魚雷 Modèle 1924",
+  "chinese_name": "55cm三连装鱼雷 Modèle 1924"
+ },
+ {
+  "id": 581,
+  "name": "55cm複合配置五連装魚雷 Modèle 1932",
+  "chinese_name": "55cm复合配置五连装鱼雷 Modèle 1932"
+ },
+ {
+  "id": 582,
+  "name": "20.3cm／50 連装砲 Modèle 1931",
+  "chinese_name": "20.3cm/50 连装炮 Modèle 1931"
+ },
+ {
+  "id": 583,
+  "name": "20.3cm/50 連装砲改(SHS改良弾)",
+  "chinese_name": "20.3cm/50 连装炮改(SHS改良弹)"
+ },
+ {
+  "id": 584,
+  "name": "Bofors 12cm単装両用砲",
+  "chinese_name": "Bofors 12cm单装两用炮"
+ },
+ {
+  "id": 585,
+  "name": "PL101(偵察)",
+  "chinese_name": "PL101(侦察)"
+ },
+ {
+  "id": 586,
+  "name": "PL101(爆装)",
+  "chinese_name": "PL101(爆装)"
+ },
+ {
+  "id": 587,
+  "name": "V-156F(SB2U輸出型)",
+  "chinese_name": "V-156F(SB2U输出型)"
+ },
+ {
+  "id": 588,
+  "name": "G-36A(F4F輸出型)",
+  "chinese_name": "G-36A(F4F输出型)"
+ },
+ {
+  "id": 589,
+  "name": "XF6F-6",
+  "chinese_name": "XF6F-6"
+ }
+]
