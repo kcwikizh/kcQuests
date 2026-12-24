@@ -10,6 +10,28 @@ from src.kcwiki.quest import Quest
 from src.kcwiki.constants import BEFORE_PARSE_FILTERS, URL_LIST, SLOT_ITEM_URL, HEADERS
 
 
+def remove_pre_maintenance_text(text):
+    if 'mw-collapsed' not in text or '维护前' not in text:
+        return text
+
+    # Read the nested divs before BEFORE_PARSE_FILTERS strips their tags.
+    page = wtp.parse(text)
+    # Process children first so deleting a block cannot invalidate a pending template.
+    for template in reversed(page.templates):
+        if template.name.strip() != '任务表':
+            continue
+        for arg in template.arguments:
+            if arg.name.strip() not in ('中文任务说明', '备注'):
+                continue
+            for div in reversed(arg.get_tags('div')):
+                classes = div.attrs.get('class', '').split()
+                if {'mw-collapsible', 'mw-collapsed'}.issubset(classes) and re.match(
+                    r"\s*'*▼\s*(?:\d{4}/\d{1,2}/\d{1,2}\s*)?维护前\s*▼", div.contents
+                ):
+                    div.string = ''
+    return page.string
+
+
 class Quests:
     output = os.path.dirname(os.path.dirname(__file__))
     files = {}
@@ -83,6 +105,7 @@ class Quests:
             self.quest_map[key] = []
             _quests = []
             for index, item in enumerate(self.files[key]):
+                item = remove_pre_maintenance_text(item)
                 item = filter_text(item, BEFORE_PARSE_FILTERS)
                 parsed = wtp.parse(item)
                 for template in parsed.templates:
