@@ -57,8 +57,12 @@ class Quest:
             if name == '中文任务说明':
                 quest.desc = filter_text(value, WT_FILTERS)
             if name == '奖励':
-                for i in arg.templates:
-                    if i.name.strip().startswith('装备奖励'):
+                templates = arg.templates
+                for source in templates:
+                    if source.name.strip() == '装备获取途径/来源':
+                        value = value.replace(source.string, '')
+                for i in templates:
+                    if i.name.strip().startswith('装备奖励') and i.string in value:
                         for _ in i.arguments:
                             if _.name.strip().startswith('编号'):
                                 value = value.replace(i.string, items[int(_.value.strip())])
@@ -69,7 +73,7 @@ class Quest:
                             if 'link=' in link_item:
                                 link_name = link_item.replace('link=', '')
                                 value = value.replace(link.string, f'「{link_name}」')
-                quest.memo = filter_text(value, WT_FILTERS)
+                quest.memo = filter_text(value.strip(), WT_FILTERS)
             if name == '备注':
                 quest.memo2 = filter_text(value, WT_FILTERS)
         return quest
